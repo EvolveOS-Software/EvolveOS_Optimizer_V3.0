@@ -4726,6 +4726,8 @@
     <sys:String x:Key="Setting_gaming-task-family-safety_Description">Monitors family safety settings and usage. Disable if you don&apos;t use family safety features</sys:String>
     <sys:String x:Key="Setting_gaming-task-power-efficiency_Name">Power Efficiency Diagnostics Task</sys:String>
     <sys:String x:Key="Setting_gaming-task-power-efficiency_Description">Analyzes system power consumption and collects energy efficiency data. Disable to reduce telemetry and background analysis</sys:String>
+    <sys:String x:Key="Setting_explorer-always-show-scrollbars_Name">Always Show Scrollbars</sys:String>
+    <sys:String x:Key="Setting_explorer-always-show-scrollbars_Description">Keep scrollbars permanently visible in Windows apps and File Explorer instead of automatically hiding them</sys:String>
     <sys:String x:Key="Setting_gaming-narrator-hotkey_Name">Narrator Win+Ctrl+Enter Hotkey</sys:String>
     <sys:String x:Key="Setting_gaming-narrator-hotkey_Description">Enable the Win+Ctrl+Enter keyboard shortcut to quickly launch Windows Narrator screen reader</sys:String>
     <sys:String x:Key="Setting_gaming-ai-fabric-service_Name">Windows AI Fabric Service</sys:String>

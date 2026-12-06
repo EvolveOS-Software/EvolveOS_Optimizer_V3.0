@@ -4363,6 +4363,33 @@ public static class GamingAndPerformanceOptimizations
                 #region Accessibility Group
                 new SettingDefinition
                 {
+                    Id = "explorer-always-show-scrollbars",
+                    IsSubjectivePreference = true,
+                    Name = "Always Show Scrollbars",
+                    Description = "Keep scrollbars permanently visible in Windows apps and File Explorer instead of automatically hiding them",
+                    GroupName = "Accessibility",
+                    InputType = InputType.Toggle,
+                    Icon = "Window",
+                    IconPack = "Fluent",
+                    IsWindows11Only = true,
+                    MinimumBuildNumber = 26300,
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_CURRENT_USER\Control Panel\Accessibility",
+                            ValueName = "DynamicScrollbars",
+                            RecommendedValue = null,
+                            EnabledValue = [0],
+                            DisabledValue = [1, null],
+                            DefaultValue = null,
+                            ValueType = RegistryValueKind.DWord,
+                            IsGroupPolicy = false,
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
                     Id = "gaming-narrator-hotkey",
                     IsSubjectivePreference = true,
                     Name = "Narrator Win+Ctrl+Enter Hotkey",
