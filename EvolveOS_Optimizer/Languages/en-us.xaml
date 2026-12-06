@@ -5000,6 +5000,12 @@
     <sys:String x:Key="Setting_privacy-chrome-telemetry_Description">Allows Google Chrome to send usage statistics and crash reports to Google.</sys:String>
     <sys:String x:Key="Setting_privacy-firefox-telemetry_Name">Mozilla Firefox Telemetry</sys:String>
     <sys:String x:Key="Setting_privacy-firefox-telemetry_Description">Allows Mozilla Firefox to send usage statistics and crash reports to Mozilla.</sys:String>
+    <sys:String x:Key="Setting_privacy-share-suggested-apps_Name">Suggested Apps in Share Window</sys:String>
+    <sys:String x:Key="Setting_privacy-share-suggested-apps_Description">Show suggested apps and promotional recommendations in the Windows Share dialog</sys:String>
+    <sys:String x:Key="Setting_privacy-get-started_Name">Get Started &amp; Tips Experience</sys:String>
+    <sys:String x:Key="Setting_privacy-get-started_Description">Show the Windows Get Started welcome app and onboarding tips</sys:String>
+    <sys:String x:Key="Setting_privacy-settings-home_Name">Settings Home Page</sys:String>
+    <sys:String x:Key="Setting_privacy-settings-home_Description">Show the Home page with personalized recommendations and account cards in Windows Settings</sys:String>
 
     <sys:String x:Key="Setting_security-uac-level_Name">User Account Control Level</sys:String>
     <sys:String x:Key="Setting_security-uac-level_Description">Controls UAC notification level and secure desktop behavior</sys:String>

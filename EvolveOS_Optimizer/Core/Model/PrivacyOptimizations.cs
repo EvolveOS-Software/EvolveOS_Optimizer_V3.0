@@ -809,6 +809,56 @@ public static class PrivacyAndSecurityOptimizations
                 },
                 new SettingDefinition
                 {
+                    Id = "privacy-share-suggested-apps",
+                    RecommendedToggleState = false,
+                    Name = "Suggested Apps in Share Window",
+                    Description = "Show suggested apps and promotional recommendations in the Windows Share dialog",
+                    GroupName = "Content Delivery & Advertising",
+                    InputType = InputType.Toggle,
+                    Icon = "ShareAndroid",
+                    IconPack = "Fluent",
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\CDP",
+                            ValueName = "EnablePromotionalAppsForShare",
+                            RecommendedValue = 0,
+                            EnabledValue = [1, null],
+                            DisabledValue = [0],
+                            DefaultValue = 1,
+                            ValueType = RegistryValueKind.DWord,
+                            IsGroupPolicy = false,
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
+                    Id = "privacy-get-started",
+                    RecommendedToggleState = false,
+                    Name = "Get Started & Tips Experience",
+                    Description = "Show the Windows Get Started welcome app and onboarding tips",
+                    GroupName = "Content Delivery & Advertising",
+                    InputType = InputType.Toggle,
+                    Icon = "Rocket",
+                    IconPack = "Fluent",
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\CloudContent",
+                            ValueName = "DisableGetStarted",
+                            RecommendedValue = 1,
+                            EnabledValue = [null],
+                            DisabledValue = [1],
+                            DefaultValue = null,
+                            ValueType = RegistryValueKind.DWord,
+                            IsGroupPolicy = true,
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
                     Id = "privacy-lock-screen",
                     IsSubjectivePreference = true,
                     Name = "Lock Screen",
@@ -1068,6 +1118,31 @@ public static class PrivacyAndSecurityOptimizations
                             DisabledValue = [0],
                             DefaultValue = null,
                             ValueType = RegistryValueKind.DWord,
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
+                    Id = "privacy-settings-home",
+                    RecommendedToggleState = false,
+                    Name = "Settings Home Page",
+                    Description = "Show the Home page with personalized recommendations and account cards in Windows Settings",
+                    GroupName = "General",
+                    InputType = InputType.Toggle,
+                    Icon = "Home",
+                    IconPack = "Fluent",
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer",
+                            ValueName = "SettingsPageVisibility",
+                            RecommendedValue = "hide:home",
+                            EnabledValue = [null],
+                            DisabledValue = ["hide:home"],
+                            DefaultValue = null,
+                            ValueType = RegistryValueKind.String,
+                            IsGroupPolicy = true,
                         },
                     },
                 },
