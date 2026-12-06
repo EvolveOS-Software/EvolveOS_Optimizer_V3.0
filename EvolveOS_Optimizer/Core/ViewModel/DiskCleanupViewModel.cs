@@ -1558,7 +1558,7 @@ namespace EvolveOS_Optimizer.Core.ViewModel
             BuildWarnings(Categories.SelectMany(c => c.Entries).Where(e => e.IsSelected));
 
         public IReadOnlyList<string> GetWarningsForEntry(DiskCleanupEntryViewModel entryVm) =>
-            BuildWarnings([entryVm]);
+            BuildWarnings((DiskCleanupEntryViewModel[])[entryVm]);
 
         public IReadOnlyList<string> GetWarningsForCategory(DiskCleanupCategoryViewModel categoryVm) =>
             BuildWarnings(categoryVm.Entries);

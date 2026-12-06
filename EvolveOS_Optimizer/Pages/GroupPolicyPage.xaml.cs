@@ -655,7 +655,7 @@ public sealed partial class GroupPolicyPage : Page, IPurgeable
         var policy = _policyStates.FirstOrDefault(s => s.Policy.Id == policyId);
         if (policy == null) return;
 
-        await RemovePoliciesAsync([policy.Policy]);
+        await RemovePoliciesAsync((GroupPolicyHelper.PolicyEntry[])[policy.Policy]);
     }
 
     private async void RemoveSelectedButton_Click(object sender, RoutedEventArgs e)
