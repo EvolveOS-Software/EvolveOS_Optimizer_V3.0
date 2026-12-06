@@ -28,7 +28,7 @@ namespace EvolveOS_Optimizer.Utilities.Helpers
                         };
 
                         using var reader = new EventLogReader(query);
-                        EventRecord record;
+                        EventRecord? record;
 
                         while ((record = reader.ReadEvent()) != null && results.Count < maxRecords)
                         {
