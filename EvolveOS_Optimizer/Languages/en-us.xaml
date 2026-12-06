@@ -4812,6 +4812,16 @@
     <sys:String x:Key="Setting_notifications-windows-security_Description">Show all notifications from Windows Security about threats, scans, and protection status</sys:String>
     <sys:String x:Key="Setting_notifications-security-maintenance_Name">Security and Maintenance Notifications</sys:String>
     <sys:String x:Key="Setting_notifications-security-maintenance_Description">Show notifications from the Security and Maintenance Action Center</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Name">Notification Banner Duration</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Description">Controls how long notification banners stay visible on screen before dismissing (in seconds)</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_0">5 seconds (Default)</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_1">7 seconds</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_2">15 seconds</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_3">30 seconds</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_4">1 minute</sys:String>
+    <sys:String x:Key="Setting_notifications-banner-duration_Option_5">5 minutes</sys:String>
+    <sys:String x:Key="Setting_notifications-usb-errors_Name">USB Connection Error Notifications</sys:String>
+    <sys:String x:Key="Setting_notifications-usb-errors_Description">Show notifications when a USB device malfunctions, fails to enumerate, or exceeds hub power limits</sys:String>
 
     <sys:String x:Key="Setting_privacy-ads-promotional-master_Name">Ads, Suggestions and Promotional Content</sys:String>
     <sys:String x:Key="Setting_privacy-ads-promotional-master_Description">Controls all advertising, suggestions, and promotional content throughout Windows</sys:String>

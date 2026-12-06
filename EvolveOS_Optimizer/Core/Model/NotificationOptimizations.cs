@@ -283,6 +283,94 @@ public static class NotificationOptimizations
                 },
                 new SettingDefinition
                 {
+                    Id = "notifications-banner-duration",
+                    IsSubjectivePreference = true,
+                    Name = "Notification Banner Duration",
+                    Description = "Controls how long notification banners stay visible on screen before dismissing (in seconds)",
+                    GroupName = "System Notifications",
+                    Icon = "AlertUrgent",
+                    IconPack = "Fluent",
+                    InputType = InputType.Selection,
+                    IsWindows11Only = true,
+                    MinimumBuildNumber = 26300,
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_CURRENT_USER\Control Panel\Accessibility",
+                            ValueName = "MessageDuration",
+                            RecommendedValue = null,
+                            DefaultValue = 5,
+                            ValueType = RegistryValueKind.DWord,
+                        },
+                    },
+                    ComboBox = new ComboBoxMetadata
+                    {
+                        Options = new[]
+                        {
+                            new ComboBoxOption
+                            {
+                                DisplayName = "5 seconds (Default)",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 5 },
+                                IsDefault = true,
+                            },
+                            new ComboBoxOption
+                            {
+                                DisplayName = "7 seconds",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 7 },
+                            },
+                            new ComboBoxOption
+                            {
+                                DisplayName = "15 seconds",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 15 },
+                            },
+                            new ComboBoxOption
+                            {
+                                DisplayName = "30 seconds",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 30 },
+                            },
+                            new ComboBoxOption
+                            {
+                                DisplayName = "1 minute",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 60 },
+                            },
+                            new ComboBoxOption
+                            {
+                                DisplayName = "5 minutes",
+                                ValueMappings = new Dictionary<string, object?> { ["MessageDuration"] = 300 },
+                            },
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
+                    Id = "notifications-usb-errors",
+                    RecommendedToggleState = false,
+                    Name = "USB Connection Error Notifications",
+                    Description = "Show notifications when a USB device malfunctions, fails to enumerate, or exceeds hub power limits",
+                    GroupName = "System Notifications",
+                    InputType = InputType.Toggle,
+                    Icon = "Usb",
+                    IconPack = "Fluent",
+                    IsSubjectivePreference = true,
+                    MinimumBuildNumber = 26300,
+                    RegistrySettings = new List<RegistrySetting>
+                    {
+                        new RegistrySetting
+                        {
+                            KeyPath = @"HKEY_CURRENT_USER\Software\Microsoft\Shell\USB",
+                            ValueName = "NotifyOnUsbErrors",
+                            RecommendedValue = 0,
+                            EnabledValue = [1, null],
+                            DisabledValue = [0],
+                            DefaultValue = null,
+                            ValueType = RegistryValueKind.DWord,
+                            IsGroupPolicy = false,
+                        },
+                    },
+                },
+                new SettingDefinition
+                {
                     Id = "notifications-capability-access",
                     Name = "Capability Access Notifications",
                     Description = "Show notifications when apps request access to system capabilities and permissions",
